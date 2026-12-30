@@ -1,0 +1,8 @@
+*.nro
+*.elf
+*.o
+*.a
+*.dll
+*.bin
+*.bak*
+__pycache__/
